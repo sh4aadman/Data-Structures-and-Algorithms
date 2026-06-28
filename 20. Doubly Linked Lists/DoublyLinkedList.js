@@ -146,7 +146,7 @@ list.push("Harry");
 list.push("Ron");
 list.push("Hermione");
 
-// Time Complexities ->
+// Time Complexities -
 // Insertion - O(1)
 // Removal - O(1)
 // Searching - O(n) [O(n / 2)]

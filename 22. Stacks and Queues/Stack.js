@@ -37,7 +37,7 @@ class Stack {
   }
 }
 
-// Time Complexities ->
+// Time Complexities -
 // Insertion - O(1)
 // Removal - O(1)
 // Searching - O(n) (Optional)

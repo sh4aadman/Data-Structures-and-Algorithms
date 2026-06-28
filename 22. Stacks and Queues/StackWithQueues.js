@@ -59,7 +59,7 @@ class Queue {
   }
 }
 
-// Explanattion
+// Explanation
 var s = new Stack();
 s.push(10).push(20).push(30);
 s.pop(); // 30
