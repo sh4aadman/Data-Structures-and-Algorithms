@@ -39,6 +39,26 @@ class BinarySearchTree {
       }
     }
   }
+
+  find(value) {
+    if (!this.root) return undefined;
+
+    var current = this.root,
+      found = false;
+
+    while (current && !found) {
+      if (value < current.value) {
+        current = current.left;
+      } else if (value > current.value) {
+        current = current.right;
+      } else {
+        found = true;
+      }
+    }
+
+    if (!found) return undefined;
+    return current;
+  }
 }
 
 var tree = new BinarySearchTree();
@@ -48,7 +68,9 @@ tree.root.right = new Node(15);
 tree.insert(6);
 tree.insert(62);
 tree.insert(13);
-console.log(tree);
+// tree.find(6);
+console.log(tree.find(13));
 
-// Time Complexities - 
+// Time Complexities -
 // Insertion - O(logn)
+// Search - O(logn) / O(n) [worst case]
